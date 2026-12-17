@@ -17,7 +17,7 @@ I'm a software engineer living between Las Vegas and San Francisco, building thi
 
 ### 🎵 Listening to right now:
 
-- [After Hours](https://youtu.be/sI3FS119zNI)
+- [Do You Remember](https://youtu.be/Vfb-Kp50Py4)
 
 ### 🌱 Currently exploring:
 
