@@ -11,6 +11,7 @@ I'm a software engineer living between Las Vegas and San Francisco, building thi
 
 ### 🛠️ Current Projects:
 
+- **[meant.sh](https://meant.sh):** Plain English to shell commands, entirely on your Mac.
 - **[dashradar.app](https://dashradar.app):** Police detection on your dash using just your phone.
 - **[tuxbank.app](https://tuxbank.app):** Privacy first calendar budget app.
 
